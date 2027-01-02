@@ -7,10 +7,10 @@ Official public Oryven plugin that generates shareable **Year-in-Review Wrapped*
 In **Oryven Admin Console → Plugins → Install from GitHub**, enter:
 
 ```
-https://github.com/imLolloTv/oryven-plugin-wrapped
+https://github.com/nloreee/oryven-plugin-wrapped
 ```
 
-Or download `oryven-plugin-wrapped.zip` from [GitHub Releases](https://github.com/imLolloTv/oryven-plugin-wrapped/releases).
+Or download `oryven-plugin-wrapped.zip` from [GitHub Releases](https://github.com/nloreee/oryven-plugin-wrapped/releases).
 
 ## AI Disclosure
 
